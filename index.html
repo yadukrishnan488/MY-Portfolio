@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Yadukrishnan S, a BCA 1st-Year Student at Jain University exploring computer science, programming, and building projects."
+  />
+  <title>Yadukrishnan S | BCA 1st-Year Student Portfolio</title>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <!-- Personal Logo / Student Name -->
+      <a href="#home" class="brand-logo" aria-label="Yadukrishnan S Home">
+        <span class="brand-mark" aria-hidden="true">YS</span>
+        <span class="brand-text">Yadukrishnan <span class="accent-text">S</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#activities" class="nav-link">Activities</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Navbar Right Actions: Theme Toggle + Mobile Hamburger -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Switch Light / Dark Mode"
+        >
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section">
+      <!-- Subtle Floating Programming Background Elements -->
+      <div class="hero-bg-elements" aria-hidden="true">
+        <span class="floating-code code-1">&lt;html&gt;</span>
+        <span class="floating-code code-2">{ }</span>
+        <span class="floating-code code-3">def learn():</span>
+        <span class="floating-code code-4">#include &lt;stdio.h&gt;</span>
+        <span class="floating-code code-5">0101</span>
+        <span class="floating-code code-6">SELECT *</span>
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>BCA 1st-Year Student &bull; Jain University</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Yadukrishnan S</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <span class="typing-prefix">Exploring as a </span>
+            <span class="typing-text" id="typing-text" aria-live="polite">BCA 1st-Year Student</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            An enthusiastic BCA student passionate about programming, technology,
+            problem-solving, and building creative digital solutions. Currently
+            exploring the world of computer science and developing practical skills
+            through projects and continuous learning.
+          </p>
+
+          <!-- Primary Action Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <button type="button" class="btn btn-secondary" id="download-resume-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials">
+            <a
+              href="https://github.com/your-github-username"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Visit Yadukrishnan S GitHub profile (replace placeholder URL)"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://linkedin.com/in/your-linkedin-username"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Visit Yadukrishnan S LinkedIn profile (replace placeholder URL)"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Photo Placeholder -->
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <img
+              class="profile-photo"
+              src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 360'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231C2541'/%3E%3Cstop offset='100%25' stop-color='%230B132B'/%3E%3C/linearGradient%3E%3ClinearGradient id='acc' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF7A30'/%3E%3Cstop offset='100%25' stop-color='%23F4A261'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='360' height='360' fill='url(%23bg)'/%3E%3Ccircle cx='180' cy='135' r='54' fill='url(%23acc)' opacity='0.9'/%3E%3Cpath d='M78 310c0-56 46-96 102-96s102 40 102 96' fill='url(%23acc)' opacity='0.82'/%3E%3Crect x='58' y='306' width='244' height='32' rx='16' fill='%230B132B' fill-opacity='0.85' stroke='%23FF7A30' stroke-opacity='0.5'/%3E%3Ctext x='180' y='327' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='13' font-weight='600'%3EProfile Photo Placeholder%3C/text%3E%3C/svg%3E"
+              alt="Profile photo placeholder for Yadukrishnan S, BCA 1st-year student"
+            />
+            <!-- Floating Student Card -->
+            <div class="hero-mini-card card-top">
+              <span class="mini-label">Degree</span>
+              <strong class="mini-value">BCA (Year 1)</strong>
+            </div>
+            <div class="hero-mini-card card-bottom">
+              <span class="mini-label">Mindset</span>
+              <strong class="mini-value">Learn &bull; Build &bull; Grow</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+         ========================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About <span class="accent-text">Me</span></h2>
+          <p class="section-subtitle">
+            Beginning my undergraduate journey in computer applications with curiosity,
+            consistency, and a focus on strong fundamentals.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card reveal">
+            <h3>My Computer Science Journey Starts Here</h3>
+            <p>
+              I am <strong>Yadukrishnan S</strong>, a first-year Bachelor of Computer
+              Applications (BCA) student at <strong>Jain University</strong>. Having recently
+              completed my higher secondary schooling, I chose BCA because I wanted a degree
+              that blends core computer science theory with hands-on software development.
+            </p>
+            <p>
+              Right now, I am focused on understanding how programs think and work under the
+              hood—starting with foundational programming in C and Python, alongside HTML, CSS,
+              and JavaScript for building interactive web pages.
+            </p>
+            <p>
+              My immediate goal is to practice coding daily, build small beginner-friendly
+              projects, participate in college tech clubs and hackathons, and gradually strengthen
+              my problem-solving skills for future internships and software development roles.
+            </p>
+            <div class="about-actions">
+              <a href="#education" class="text-link">View Education Timeline &rarr;</a>
+              <a href="#achievements" class="text-link">Explore Achievements &rarr;</a>
+            </div>
+          </div>
+
+          <div class="about-highlights">
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">&#127891;</div>
+              <div>
+                <h4>Why I Chose BCA</h4>
+                <p>
+                  A structured path to learn programming, databases, web technologies, and
+                  software engineering from the ground up.
+                </p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">&#128187;</div>
+              <div>
+                <h4>Programming Interests</h4>
+                <p>
+                  Writing clean logic, creating beginner web apps, solving entry-level coding
+                  puzzles, and learning how databases store information.
+                </p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">&#127919;</div>
+              <div>
+                <h4>1st-Year Learning Goals</h4>
+                <p>
+                  Build consistency in C &amp; Python, complete my first web mini-projects, and
+                  collaborate with peers in workshops and tech events.
+                </p>
+              </div>
+            </article>
+
+            <article class="highlight-card card reveal">
+              <div class="highlight-icon" aria-hidden="true">&#128640;</div>
+              <div>
+                <h4>Career Aspirations</h4>
+                <p>
+                  Grow into a dependable full-stack or software developer who solves real-world
+                  problems with thoughtful, reliable technology.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TECHNICAL SKILLS SECTION (Editable for Beginner Accuracy)
+         ========================================================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I'm Learning</span>
+          <h2 class="section-title">Technical <span class="accent-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Technologies and computer science concepts I am currently learning or planning to
+            explore during my BCA program. Use the customize controls to remove items you haven't
+            started yet or add new ones.
+          </p>
+        </div>
+
+        <!-- Skill Customization Toolbar -->
+        <div class="skills-toolbar card reveal">
+          <div class="toolbar-info">
+            <strong>Beginner-Friendly Skill Manager:</strong>
+            <span>Customize this list to reflect only what you have learned so far.</span>
+          </div>
+          <div class="toolbar-actions">
+            <button type="button" class="btn btn-sm btn-secondary" id="toggle-edit-skills-btn">
+              Customize Skills
+            </button>
+            <button type="button" class="btn btn-sm btn-outline" id="reset-skills-btn">
+              Reset Defaults
+            </button>
+          </div>
+        </div>
+
+        <!-- Add New Skill Form (Visible in Edit Mode) -->
+        <form class="add-skill-form card hidden" id="add-skill-form" novalidate>
+          <div class="form-row">
+            <div class="field-group">
+              <label for="new-skill-name">Skill Name</label>
+              <input
+                type="text"
+                id="new-skill-name"
+                placeholder="e.g., C++, Figma, SQL"
+                maxlength="40"
+              />
+            </div>
+            <div class="field-group">
+              <label for="new-skill-category">Category</label>
+              <select id="new-skill-category">
+                <option value="languages">Programming Languages</option>
+                <option value="web">Web Development</option>
+                <option value="cs">CS Fundamentals</option>
+                <option value="tools">Tools &amp; Platforms</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="new-skill-level">Current Stage</label>
+              <select id="new-skill-level">
+                <option value="Practicing">Practicing (60%)</option>
+                <option value="Beginner">Beginner (40%)</option>
+                <option value="Learning">Learning (25%)</option>
+                <option value="Planned">Planned (10%)</option>
+              </select>
+            </div>
+            <div class="field-group field-submit">
+              <button type="submit" class="btn btn-primary btn-sm">Add Skill</button>
+            </div>
+          </div>
+          <p class="form-feedback" id="skill-form-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Skills Categories Grid (Rendered & Managed via JS + Editable HTML fallback note) -->
+        <div class="skills-grid" id="skills-grid">
+          <!-- Category 1: Programming Languages -->
+          <article class="skill-category-card card reveal" data-category="languages">
+            <div class="category-header">
+              <h3>Programming Languages</h3>
+              <span class="category-badge">Core Logic</span>
+            </div>
+            <ul class="skill-list" data-skill-list="languages">
+              <li class="skill-item" data-skill-id="lang-c">
+                <div class="skill-meta">
+                  <span class="skill-name">C</span>
+                  <span class="skill-stage">Beginner</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 45%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="lang-python">
+                <div class="skill-meta">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-stage">Learning</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 40%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="lang-java">
+                <div class="skill-meta">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-stage">Planned / Intro</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 20%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="lang-js">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-stage">Beginner</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 35%"></div>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Web Development -->
+          <article class="skill-category-card card reveal" data-category="web">
+            <div class="category-header">
+              <h3>Web Development</h3>
+              <span class="category-badge">Frontend Basics</span>
+            </div>
+            <ul class="skill-list" data-skill-list="web">
+              <li class="skill-item" data-skill-id="web-html">
+                <div class="skill-meta">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-stage">Practicing</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 60%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="web-css">
+                <div class="skill-meta">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-stage">Practicing</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 55%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="web-js">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript (DOM)</span>
+                  <span class="skill-stage">Learning</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 35%"></div>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Computer Science Fundamentals -->
+          <article class="skill-category-card card reveal" data-category="cs">
+            <div class="category-header">
+              <h3>CS Fundamentals</h3>
+              <span class="category-badge">Academic Core</span>
+            </div>
+            <ul class="skill-list" data-skill-list="cs">
+              <li class="skill-item" data-skill-id="cs-dsa">
+                <div class="skill-meta">
+                  <span class="skill-name">Data Structures &amp; Algorithms</span>
+                  <span class="skill-stage">Exploring</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 25%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="cs-oop">
+                <div class="skill-meta">
+                  <span class="skill-name">Object-Oriented Programming</span>
+                  <span class="skill-stage">Learning</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 30%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="cs-dbms">
+                <div class="skill-meta">
+                  <span class="skill-name">Database Management Systems</span>
+                  <span class="skill-stage">Introductory</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 25%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="cs-cn">
+                <div class="skill-meta">
+                  <span class="skill-name">Computer Networks</span>
+                  <span class="skill-stage">Introductory</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 20%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="cs-os">
+                <div class="skill-meta">
+                  <span class="skill-name">Operating Systems</span>
+                  <span class="skill-stage">Introductory</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 20%"></div>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Tools and Platforms -->
+          <article class="skill-category-card card reveal" data-category="tools">
+            <div class="category-header">
+              <h3>Tools &amp; Platforms</h3>
+              <span class="category-badge">Workflow</span>
+            </div>
+            <ul class="skill-list" data-skill-list="tools">
+              <li class="skill-item" data-skill-id="tool-git">
+                <div class="skill-meta">
+                  <span class="skill-name">Git &amp; GitHub</span>
+                  <span class="skill-stage">Beginner</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 40%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="tool-vscode">
+                <div class="skill-meta">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-stage">Practicing</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 65%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="tool-mysql">
+                <div class="skill-meta">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-stage">Introductory</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 25%"></div>
+                </div>
+              </li>
+              <li class="skill-item" data-skill-id="tool-linux">
+                <div class="skill-meta">
+                  <span class="skill-name">Linux Basics</span>
+                  <span class="skill-stage">Exploring</span>
+                </div>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-progress" style="width: 25%"></div>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACHIEVEMENTS SECTION (MOST IMPORTANT)
+         NOTE: All cards are clearly labeled Sample Placeholders.
+         Replace each placeholder with your genuine achievements.
+         ========================================================= -->
+    <section id="achievements" class="section achievements-featured">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">BCA Journey Milestones</span>
+          <h2 class="section-title">
+            Academic &amp; Technical <span class="accent-text">Achievements</span>
+          </h2>
+          <p class="section-subtitle">
+            Highlighting milestones across academics, coding practice, projects, technical
+            events, online learning, and campus leadership. All entries below are clearly
+            labeled <strong>sample placeholders</strong> ready to be replaced with your genuine
+            achievements.
+          </p>
+        </div>
+
+        <!-- Featured Summary Strip -->
+        <div class="achievements-summary reveal">
+          <div class="summary-stat">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Growth Pillars</span>
+          </div>
+          <div class="summary-stat">
+            <span class="stat-number">1st Year</span>
+            <span class="stat-label">BCA Journey Tracker</span>
+          </div>
+          <div class="summary-stat">
+            <span class="stat-number">Verified</span>
+            <span class="stat-label">Proof &amp; Link Ready</span>
+          </div>
+          <div class="summary-notice">
+            <strong>Placeholder Notice:</strong> These sample cards demonstrate realistic BCA
+            achievements. Swap the title, date, proof image, and link with your own records as
+            you earn them.
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter achievements by category">
+          <button type="button" class="filter-btn active" data-achievement-filter="all" role="tab" aria-selected="true">All Categories</button>
+          <button type="button" class="filter-btn" data-achievement-filter="academic" role="tab" aria-selected="false">Academic</button>
+          <button type="button" class="filter-btn" data-achievement-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-achievement-filter="project" role="tab" aria-selected="false">Project</button>
+          <button type="button" class="filter-btn" data-achievement-filter="events" role="tab" aria-selected="false">Technical Events</button>
+          <button type="button" class="filter-btn" data-achievement-filter="learning" role="tab" aria-selected="false">Learning</button>
+          <button type="button" class="filter-btn" data-achievement-filter="leadership" role="tab" aria-selected="false">Leadership &amp; Community</button>
+        </div>
+
+        <!-- Achievements Grid -->
+        <div class="achievements-grid" id="achievements-grid">
+          <!-- 1. Academic Achievements -->
+          <article class="achievement-card card reveal" data-achievement-category="academic">
+            <div class="achievement-top">
+              <span class="category-pill">Academic</span>
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="proof-thumb">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230B132B'/%3E%3Crect x='16' y='16' width='368' height='168' rx='10' fill='%231C2541' stroke='%23FF7A30' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23F4A261' font-family='sans-serif' font-size='15' font-weight='700'%3EAcademic Proof / Marksheet Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23B8C1D1' font-family='sans-serif' font-size='12'%3EReplace with semester scorecard or merit letter%3C/text%3E%3C/svg%3E"
+                alt="Sample academic achievement proof placeholder"
+              />
+            </div>
+            <div class="achievement-body">
+              <span class="achievement-date">Academic Year 2026–2027 (Sample)</span>
+              <h3>Semester Academic Excellence / Subject Topper</h3>
+              <p>
+                Placeholder for strong semester SGPA, top performance in core BCA subjects
+                (such as C Programming or Computer Fundamentals), or department-level academic
+                recognition.
+              </p>
+            </div>
+            <div class="achievement-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary preview-modal-btn"
+                data-modal-type="Achievement Proof"
+                data-modal-title="Sample: Semester Academic Excellence"
+                data-modal-org="Department of Computer Applications, Jain University"
+                data-modal-date="Academic Year 2026–2027 (Placeholder)"
+                data-modal-desc="Replace this placeholder with your official semester marksheet, department merit certificate, or academic award details."
+              >
+                View Proof
+              </button>
+              <a href="#contact" class="card-ext-link">External Link Placeholder &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 2. Programming Achievements -->
+          <article class="achievement-card card reveal" data-achievement-category="programming">
+            <div class="achievement-top">
+              <span class="category-pill">Programming</span>
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="proof-thumb">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230B132B'/%3E%3Crect x='16' y='16' width='368' height='168' rx='10' fill='%231C2541' stroke='%23FF7A30' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23F4A261' font-family='sans-serif' font-size='15' font-weight='700'%3ECoding Profile / Badge Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23B8C1D1' font-family='sans-serif' font-size='12'%3EHackerRank, LeetCode, or contest screenshot%3C/text%3E%3C/svg%3E"
+                alt="Sample programming achievement proof placeholder"
+              />
+            </div>
+            <div class="achievement-body">
+              <span class="achievement-date">1st Year Milestone (Sample)</span>
+              <h3>Beginner Coding Challenges &amp; Problem Solving</h3>
+              <p>
+                Placeholder for solving beginner C/Python challenges on HackerRank, completing
+                algorithm practice sets, or participating in intra-college coding competitions.
+              </p>
+            </div>
+            <div class="achievement-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary preview-modal-btn"
+                data-modal-type="Achievement Proof"
+                data-modal-title="Sample: Beginner Coding Challenges"
+                data-modal-org="HackerRank / College Coding Club"
+                data-modal-date="1st Year Milestone (Placeholder)"
+                data-modal-desc="Add a screenshot of your HackerRank star badge, solved problem count, or coding competition participation certificate."
+              >
+                View Proof
+              </button>
+              <a href="https://www.hackerrank.com/" target="_blank" rel="noopener noreferrer" class="card-ext-link">Profile Link &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 3. Project Achievements -->
+          <article class="achievement-card card reveal" data-achievement-category="project">
+            <div class="achievement-top">
+              <span class="category-pill">Project</span>
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="proof-thumb">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230B132B'/%3E%3Crect x='16' y='16' width='368' height='168' rx='10' fill='%231C2541' stroke='%23FF7A30' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23F4A261' font-family='sans-serif' font-size='15' font-weight='700'%3EProject Showcase Proof Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23B8C1D1' font-family='sans-serif' font-size='12'%3EPortfolio, Calculator, or Python Mini-Project%3C/text%3E%3C/svg%3E"
+                alt="Sample project achievement proof placeholder"
+              />
+            </div>
+            <div class="achievement-body">
+              <span class="achievement-date">Semester 1–2 (Sample)</span>
+              <h3>Built First Web &amp; Python Mini-Projects</h3>
+              <p>
+                Placeholder for developing a responsive personal portfolio website, JavaScript
+                calculator, Python-based student record tool, or MySQL database-driven mini app.
+              </p>
+            </div>
+            <div class="achievement-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary preview-modal-btn"
+                data-modal-type="Achievement Proof"
+                data-modal-title="Sample: First Web & Python Mini-Projects"
+                data-modal-org="Self-Directed & Academic Labs"
+                data-modal-date="Semester 1–2 (Placeholder)"
+                data-modal-desc="Replace with screenshots of your deployed portfolio, GitHub commits, or lab project evaluation feedback."
+              >
+                View Proof
+              </button>
+              <a href="#projects" class="card-ext-link">See Projects &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 4. Technical Event Achievements -->
+          <article class="achievement-card card reveal" data-achievement-category="events">
+            <div class="achievement-top">
+              <span class="category-pill">Technical Events</span>
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="proof-thumb">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230B132B'/%3E%3Crect x='16' y='16' width='368' height='168' rx='10' fill='%231C2541' stroke='%23FF7A30' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23F4A261' font-family='sans-serif' font-size='15' font-weight='700'%3ETech Event / Hackathon Proof%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23B8C1D1' font-family='sans-serif' font-size='12'%3EParticipation badge or workshop certificate%3C/text%3E%3C/svg%3E"
+                alt="Sample technical event achievement proof placeholder"
+              />
+            </div>
+            <div class="achievement-body">
+              <span class="achievement-date">2026–2027 (Sample)</span>
+              <h3>Hackathon, Tech Workshop &amp; Paper Presentation</h3>
+              <p>
+                Placeholder for participating in beginner-friendly hackathons, hands-on technical
+                workshops, college coding events, project demos, or student paper presentations.
+              </p>
+            </div>
+            <div class="achievement-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary preview-modal-btn"
+                data-modal-type="Achievement Proof"
+                data-modal-title="Sample: Hackathon & Technical Event Participation"
+                data-modal-org="University Tech Fest / Workshop Organizers"
+                data-modal-date="2026–2027 (Placeholder)"
+                data-modal-desc="Upload your event participation certificate, team demo photo, or presentation slide summary."
+              >
+                View Proof
+              </button>
+              <a href="#activities" class="card-ext-link">View Timeline &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 5. Learning Achievements -->
+          <article class="achievement-card card reveal" data-achievement-category="learning">
+            <div class="achievement-top">
+              <span class="category-pill">Learning</span>
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="proof-thumb">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230B132B'/%3E%3Crect x='16' y='16' width='368' height='168' rx='10' fill='%231C2541' stroke='%23FF7A30' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23F4A261' font-family='sans-serif' font-size='15' font-weight='700'%3ENPTEL / Online Course Proof%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23B8C1D1' font-family='sans-serif' font-size='12'%3ECompleted course or language milestone%3C/text%3E%3C/svg%3E"
+                alt="Sample learning achievement proof placeholder"
+              />
+            </div>
+            <div class="achievement-body">
+              <span class="achievement-date">2026–2027 (Sample)</span>
+              <h3>NPTEL &amp; Online Programming Course Completion</h3>
+              <p>
+                Placeholder for completing recognized online courses (such as NPTEL, SWAYAM, or
+                introductory MOOCs), learning a new programming language, or finishing coding
+                streaks.
+              </p>
+            </div>
+            <div class="achievement-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary preview-modal-btn"
+                data-modal-type="Achievement Proof"
+                data-modal-title="Sample: NPTEL & Online Course Completion"
+                data-modal-org="NPTEL / Recognized Online Platform"
+                data-modal-date="2026–2027 (Placeholder)"
+                data-modal-desc="Insert your verified course completion certificate and credential verification URL here."
+              >
+                View Proof
+              </button>
+              <a href="#certifications" class="card-ext-link">See Certificates &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 6. Leadership and Community Achievements -->
+          <article class="achievement-card card reveal" data-achievement-category="leadership">
+            <div class="achievement-top">
+              <span class="category-pill">Leadership &amp; Community</span>
+              <span class="placeholder-badge">Sample Placeholder</span>
+            </div>
+            <div class="proof-thumb">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230B132B'/%3E%3Crect x='16' y='16' width='368' height='168' rx='10' fill='%231C2541' stroke='%23FF7A30' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23F4A261' font-family='sans-serif' font-size='15' font-weight='700'%3ECommunity &amp; Volunteering Proof%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23B8C1D1' font-family='sans-serif' font-size='12'%3ECoding club, peer study, or event volunteering%3C/text%3E%3C/svg%3E"
+                alt="Sample leadership and community achievement proof placeholder"
+              />
+            </div>
+            <div class="achievement-body">
+              <span class="achievement-date">2026–2027 (Sample)</span>
+              <h3>Tech Volunteering, Coding Club &amp; Peer Learning</h3>
+              <p>
+                Placeholder for volunteering in department tech fests, helping organize campus
+                workshops, joining student coding clubs, or hosting peer study sessions.
+              </p>
+            </div>
+            <div class="achievement-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary preview-modal-btn"
+                data-modal-type="Achievement Proof"
+                data-modal-title="Sample: Volunteering & Peer-Learning Contribution"
+                data-modal-org="BCA Student Club / College Tech Committee"
+                data-modal-date="2026–2027 (Placeholder)"
+                data-modal-desc="Add a volunteer appreciation letter, event organizer badge, or club membership note."
+              >
+                View Proof
+              </button>
+              <a href="#activities" class="card-ext-link">Activity Log &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+         ========================================================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Hands-On Practice</span>
+          <h2 class="section-title">Beginner <span class="accent-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Practical first-year BCA project ideas and starter builds focused on mastering HTML,
+            CSS, JavaScript, Python, and MySQL fundamentals.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter projects by technology">
+          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="web" role="tab" aria-selected="false">HTML / CSS / JS</button>
+          <button type="button" class="filter-btn" data-project-filter="python" role="tab" aria-selected="false">Python</button>
+          <button type="button" class="filter-btn" data-project-filter="database" role="tab" aria-selected="false">Python &amp; MySQL</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal" data-project-category="web">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='24' y='24' width='432' height='36' rx='8' fill='%231C2541'/%3E%3Ccircle cx='46' cy='42' r='6' fill='%23FF7A30'/%3E%3Ccircle cx='66' cy='42' r='6' fill='%23F4A261'/%3E%3Crect x='24' y='78' width='250' height='28' rx='6' fill='%23FF7A30' fill-opacity='0.85'/%3E%3Crect x='24' y='120' width='432' height='110' rx='10' fill='%231C2541'/%3E%3Ctext x='240' y='180' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='16' font-weight='600'%3EPersonal Portfolio Preview%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for Personal Portfolio Website project"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>Personal Portfolio Website</h3>
+                <span class="project-tag">Starter Showcase</span>
+              </div>
+              <p>
+                A responsive multi-section personal website built from scratch to showcase BCA
+                skills, academic milestones, projects, and certifications.
+              </p>
+              <div class="tech-badges">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="Personal Portfolio Website"
+                  data-modal-org="HTML5 &bull; CSS3 &bull; Vanilla JavaScript"
+                  data-modal-date="1st-Year Web Project"
+                  data-modal-desc="You are viewing this live portfolio right now! Replace the GitHub link with your repository URL after uploading your code."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal" data-project-category="web">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='150' y='22' width='180' height='216' rx='14' fill='%231C2541' stroke='%23FF7A30' stroke-width='2'/%3E%3Crect x='166' y='38' width='148' height='44' rx='6' fill='%230B132B'/%3E%3Ctext x='298' y='66' text-anchor='end' fill='%23F4A261' font-family='monospace' font-size='20'%3E128 + 32%3C/text%3E%3Ctext x='240' y='155' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='15' font-weight='600'%3ESimple Calculator UI%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for Simple Calculator web application"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>Simple Calculator</h3>
+                <span class="project-tag">Sample Idea</span>
+              </div>
+              <p>
+                A clean browser-based calculator supporting basic arithmetic operations, clear
+                reset controls, and keyboard-friendly button interactions.
+              </p>
+              <div class="tech-badges">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="Simple Calculator"
+                  data-modal-org="HTML &bull; CSS &bull; JavaScript"
+                  data-modal-date="Beginner DOM Project Placeholder"
+                  data-modal-desc="Sample project placeholder. Link this button to your deployed GitHub Pages calculator demo once built."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal" data-project-category="python">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='40' y='30' width='400' height='200' rx='12' fill='%231C2541' stroke='%23F4A261' stroke-width='2'/%3E%3Ctext x='64' y='72' fill='%23FF7A30' font-family='monospace' font-size='14'%3E&gt;&gt;&gt; Student Record Menu%3C/text%3E%3Ctext x='64' y='104' fill='%23B8C1D1' font-family='monospace' font-size='13'%3E1. Add Student  2. View All%3C/text%3E%3Ctext x='64' y='130' fill='%23B8C1D1' font-family='monospace' font-size='13'%3E3. Search Roll  4. Update%3C/text%3E%3Ctext x='240' y='190' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='15' font-weight='600'%3EPython Console App%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for Python Student Record Management System"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>Student Record Management System</h3>
+                <span class="project-tag">Sample Idea</span>
+              </div>
+              <p>
+                A menu-driven Python application to add, search, update, and store student
+                academic details using lists, dictionaries, and file handling.
+              </p>
+              <div class="tech-badges">
+                <span>Python</span>
+                <span>File Handling</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="Student Record Management System"
+                  data-modal-org="Python (CLI / File Handling)"
+                  data-modal-date="Beginner Python Project Placeholder"
+                  data-modal-desc="Sample project placeholder. Add screenshots of your terminal output or a link to your Replit/GitHub demo."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card reveal" data-project-category="web">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='75' y='30' width='330' height='200' rx='12' fill='%231C2541'/%3E%3Crect x='100' y='56' width='280' height='32' rx='6' fill='%230B132B'/%3E%3Crect x='100' y='104' width='220' height='20' rx='4' fill='%23FF7A30' fill-opacity='0.7'/%3E%3Crect x='100' y='136' width='250' height='20' rx='4' fill='%23F4A261' fill-opacity='0.5'/%3E%3Ctext x='240' y='204' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='15' font-weight='600'%3ETo-Do List Web App%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for JavaScript To-Do List Application"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>To-Do List Application</h3>
+                <span class="project-tag">Sample Idea</span>
+              </div>
+              <p>
+                An interactive task tracker allowing users to add study tasks, mark items
+                complete, filter pending work, and persist tasks in browser storage.
+              </p>
+              <div class="tech-badges">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="To-Do List Application"
+                  data-modal-org="JavaScript &bull; localStorage"
+                  data-modal-date="Beginner JS Project Placeholder"
+                  data-modal-desc="Sample project placeholder. Link to your live To-Do app URL after practicing DOM manipulation and events."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card card reveal" data-project-category="database">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='50' y='32' width='380' height='196' rx='12' fill='%231C2541' stroke='%23FF7A30' stroke-width='2'/%3E%3Crect x='74' y='56' width='332' height='28' rx='4' fill='%23FF7A30' fill-opacity='0.25'/%3E%3Ctext x='240' y='75' text-anchor='middle' fill='%23F4A261' font-family='monospace' font-size='13'%3ETABLE: books (id, title, status)%3C/text%3E%3Ctext x='240' y='158' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='15' font-weight='600'%3ELibrary Management System%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for Library Management System with Python and MySQL"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>Library Management System</h3>
+                <span class="project-tag">Sample Idea</span>
+              </div>
+              <p>
+                A database-connected application for tracking book inventory, student issue/return
+                dates, and search queries using Python and MySQL.
+              </p>
+              <div class="tech-badges">
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>SQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="Library Management System"
+                  data-modal-org="Python &bull; MySQL"
+                  data-modal-date="Database Mini-Project Placeholder"
+                  data-modal-desc="Sample project placeholder. Ideal for connecting Python with MySQL tables once you cover DBMS basics."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card card reveal" data-project-category="python">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='65' y='34' width='350' height='192' rx='12' fill='%231C2541'/%3E%3Ctext x='240' y='106' text-anchor='middle' fill='%23FF7A30' font-family='monospace' font-size='26' font-weight='700'%3E[ ? ] 1 - 100%3C/text%3E%3Ctext x='240' y='158' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='15' font-weight='600'%3ENumber Guessing Game%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for Python Number Guessing Game"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>Number Guessing Game</h3>
+                <span class="project-tag">Sample Idea</span>
+              </div>
+              <p>
+                A beginner logic game built in Python using loops, conditionals, random number
+                generation, attempt counters, and difficulty levels.
+              </p>
+              <div class="tech-badges">
+                <span>Python</span>
+                <span>Control Flow</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="Number Guessing Game"
+                  data-modal-org="Python Basics"
+                  data-modal-date="1st-Year Practice Placeholder"
+                  data-modal-desc="Sample project placeholder. Great first Python exercise for practicing while-loops, input validation, and random numbers."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card card reveal" data-project-category="web">
+            <div class="project-preview">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 260'%3E%3Crect width='480' height='260' fill='%230B132B'/%3E%3Crect x='145' y='32' width='190' height='190' rx='12' fill='%231C2541'/%3E%3Cline x1='208' y1='46' x2='208' y2='208' stroke='%23B8C1D1' stroke-width='2'/%3E%3Cline x1='272' y1='46' x2='272' y2='208' stroke='%23B8C1D1' stroke-width='2'/%3E%3Cline x1='159' y1='96' x2='321' y2='96' stroke='%23B8C1D1' stroke-width='2'/%3E%3Cline x1='159' y1='158' x2='321' y2='158' stroke='%23B8C1D1' stroke-width='2'/%3E%3Ctext x='178' y='80' fill='%23FF7A30' font-family='sans-serif' font-size='26' font-weight='700'%3EX%3C/text%3E%3Ctext x='232' y='138' fill='%23F4A261' font-family='sans-serif' font-size='26' font-weight='700'%3EO%3C/text%3E%3Ctext x='290' y='196' fill='%23FF7A30' font-family='sans-serif' font-size='26' font-weight='700'%3EX%3C/text%3E%3C/svg%3E"
+                alt="Preview placeholder for Tic-Tac-Toe Game web project"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h3>Tic-Tac-Toe Game</h3>
+                <span class="project-tag">Sample Idea</span>
+              </div>
+              <p>
+                A browser-based two-player Tic-Tac-Toe game featuring win/draw detection, turn
+                indicators, score tracking, and instant board reset.
+              </p>
+              <div class="tech-badges">
+                <span>HTML</span>
+                <span>CSS Grid</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-primary preview-modal-btn"
+                  data-modal-type="Project Demo"
+                  data-modal-title="Tic-Tac-Toe Game"
+                  data-modal-org="HTML &bull; CSS Grid &bull; JavaScript"
+                  data-modal-date="Beginner Game Project Placeholder"
+                  data-modal-desc="Sample project placeholder. Link this button to your interactive Tic-Tac-Toe game once deployed."
+                >
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATIONS SECTION
+         ========================================================= -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Continuous Learning</span>
+          <h2 class="section-title">Courses &amp; <span class="accent-text">Certifications</span></h2>
+          <p class="section-subtitle">
+            Structured certificate placeholders for foundational programming, web development,
+            databases, and college workshops. Replace each placeholder as you earn certificates.
+          </p>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Cert 1 -->
+          <article class="cert-card card reveal">
+            <div class="cert-badge-row">
+              <span class="cert-icon" aria-hidden="true">&#128220;</span>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <h3>Programming Fundamentals (C / Logic)</h3>
+            <p class="cert-org">[Issuing Organization Placeholder]</p>
+            <p class="cert-date">Completion Date: [Month Year]</p>
+            <button
+              type="button"
+              class="btn btn-sm btn-secondary preview-modal-btn"
+              data-modal-type="Certificate Preview"
+              data-modal-title="Programming Fundamentals Certificate (Placeholder)"
+              data-modal-org="[Issuing Organization, e.g., NPTEL / Coursera / College]"
+              data-modal-date="[Completion Date Placeholder]"
+              data-modal-desc="Replace this placeholder with your earned programming certificate title, credential ID, and certificate image."
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Cert 2 -->
+          <article class="cert-card card reveal">
+            <div class="cert-badge-row">
+              <span class="cert-icon" aria-hidden="true">&#128013;</span>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <h3>Python Programming for Beginners</h3>
+            <p class="cert-org">[Issuing Organization Placeholder]</p>
+            <p class="cert-date">Completion Date: [Month Year]</p>
+            <button
+              type="button"
+              class="btn btn-sm btn-secondary preview-modal-btn"
+              data-modal-type="Certificate Preview"
+              data-modal-title="Python Programming Certificate (Placeholder)"
+              data-modal-org="[Issuing Organization Placeholder]"
+              data-modal-date="[Completion Date Placeholder]"
+              data-modal-desc="Placeholder for a beginner Python certification covering syntax, functions, loops, and basic problem-solving."
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Cert 3 -->
+          <article class="cert-card card reveal">
+            <div class="cert-badge-row">
+              <span class="cert-icon" aria-hidden="true">&#127760;</span>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <h3>Responsive Web Development (HTML &amp; CSS)</h3>
+            <p class="cert-org">[Issuing Organization Placeholder]</p>
+            <p class="cert-date">Completion Date: [Month Year]</p>
+            <button
+              type="button"
+              class="btn btn-sm btn-secondary preview-modal-btn"
+              data-modal-type="Certificate Preview"
+              data-modal-title="Web Development Certificate (Placeholder)"
+              data-modal-org="[Issuing Organization, e.g., freeCodeCamp / Coursera]"
+              data-modal-date="[Completion Date Placeholder]"
+              data-modal-desc="Placeholder for an introductory HTML5, CSS3, and responsive web design completion certificate."
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Cert 4 -->
+          <article class="cert-card card reveal">
+            <div class="cert-badge-row">
+              <span class="cert-icon" aria-hidden="true">&#128451;</span>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <h3>Database &amp; SQL Essentials</h3>
+            <p class="cert-org">[Issuing Organization Placeholder]</p>
+            <p class="cert-date">Completion Date: [Month Year]</p>
+            <button
+              type="button"
+              class="btn btn-sm btn-secondary preview-modal-btn"
+              data-modal-type="Certificate Preview"
+              data-modal-title="Database & SQL Certificate (Placeholder)"
+              data-modal-org="[Issuing Organization Placeholder]"
+              data-modal-date="[Completion Date Placeholder]"
+              data-modal-desc="Placeholder for an introductory SQL and relational database management certificate."
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Cert 5 -->
+          <article class="cert-card card reveal">
+            <div class="cert-badge-row">
+              <span class="cert-icon" aria-hidden="true">&#128736;</span>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <h3>Technical Workshop Participation</h3>
+            <p class="cert-org">[Jain University / Department Club]</p>
+            <p class="cert-date">Completion Date: [Month Year]</p>
+            <button
+              type="button"
+              class="btn btn-sm btn-secondary preview-modal-btn"
+              data-modal-type="Certificate Preview"
+              data-modal-title="Technical Workshop Certificate (Placeholder)"
+              data-modal-org="[Jain University / Workshop Host]"
+              data-modal-date="[Completion Date Placeholder]"
+              data-modal-desc="Placeholder for college hands-on workshop certificates (such as Git & GitHub, Linux basics, or Web Bootcamp)."
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <!-- Cert 6 -->
+          <article class="cert-card card reveal">
+            <div class="cert-badge-row">
+              <span class="cert-icon" aria-hidden="true">&#127894;</span>
+              <span class="placeholder-badge">Placeholder</span>
+            </div>
+            <h3>Online Course Completion (MOOC / NPTEL)</h3>
+            <p class="cert-org">[Issuing Organization Placeholder]</p>
+            <p class="cert-date">Completion Date: [Month Year]</p>
+            <button
+              type="button"
+              class="btn btn-sm btn-secondary preview-modal-btn"
+              data-modal-type="Certificate Preview"
+              data-modal-title="Online Course Completion Certificate (Placeholder)"
+              data-modal-org="[NPTEL / SWAYAM / Udemy / Coursera]"
+              data-modal-date="[Completion Date Placeholder]"
+              data-modal-desc="Placeholder for recognized online coursework completed alongside your BCA curriculum."
+            >
+              View Certificate
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WORKSHOPS & EXTRACURRICULAR ACTIVITIES (TIMELINE)
+         ========================================================= -->
+    <section id="activities" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Campus Involvement</span>
+          <h2 class="section-title">
+            Workshops &amp; <span class="accent-text">Activities</span>
+          </h2>
+          <p class="section-subtitle">
+            A timeline of technical workshops, hackathons, department tech fests, volunteering,
+            and peer-learning activities (sample timeline placeholders to personalize).
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-meta">
+                <span class="timeline-date">[Semester 1 &bull; Sample]</span>
+                <span class="placeholder-badge">Sample Placeholder</span>
+              </div>
+              <h3>College Workshops &amp; Technical Seminars</h3>
+              <p>
+                Attended department-led orientation sessions and beginner workshops on programming
+                basics, Git/GitHub version control, and modern software tools.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-meta">
+                <span class="timeline-date">[Semester 1–2 &bull; Sample]</span>
+                <span class="placeholder-badge">Sample Placeholder</span>
+              </div>
+              <h3>Coding Bootcamps &amp; Hackathons</h3>
+              <p>
+                Participated in beginner coding bootcamps and campus hackathons to experience
+                teamwork, time-boxed problem-solving, and rapid prototyping.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-meta">
+                <span class="timeline-date">[Academic Year 2026–27 &bull; Sample]</span>
+                <span class="placeholder-badge">Sample Placeholder</span>
+              </div>
+              <h3>Department Activities &amp; College Tech Fests</h3>
+              <p>
+                Took part in BCA department quizzes, debugging contests, and annual tech fest
+                events to connect with seniors and learn new tech trends.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-meta">
+                <span class="timeline-date">[Ongoing &bull; Sample]</span>
+                <span class="placeholder-badge">Sample Placeholder</span>
+              </div>
+              <h3>Volunteering &amp; Peer-Learning Sessions</h3>
+              <p>
+                Volunteered as an event coordinator helper and joined peer study groups to
+                collaboratively practice C, Python, and web development exercises.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION (TIMELINE)
+         ========================================================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Path</span>
+          <h2 class="section-title">My <span class="accent-text">Education</span></h2>
+          <p class="section-subtitle">
+            Academic progression from higher secondary schooling into my undergraduate computer
+            applications degree.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker active-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-meta">
+                <span class="timeline-date">2026 – 2029 (Expected)</span>
+                <span class="category-pill">Current Degree &bull; First Year</span>
+              </div>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="edu-institution">Jain University</p>
+              <p>
+                Currently in my <strong>First Year</strong>, building core foundations in
+                programming languages, web technologies, discrete mathematics, database
+                concepts, and computer fundamentals.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-meta">
+                <span class="timeline-date">[Completion Year, e.g., 2026]</span>
+                <span class="placeholder-badge">Update Details</span>
+              </div>
+              <h3>Higher Secondary Education (Class 12 / 10+2)</h3>
+              <p class="edu-institution">[Your School / Pre-University College Name]</p>
+              <p>
+                Completed Class 12 in <strong>[Your Stream, e.g., Computer Science / Science / Commerce]</strong>
+                with <strong>[Percentage / Grade Placeholder]</strong>, sparking my interest in
+                software and computing.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In <span class="accent-text">Touch</span></h2>
+          <p class="section-subtitle">
+            Open to connecting with fellow students, mentors, and tech communities for
+            learning opportunities, group projects, and campus collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-info card reveal">
+            <h3>Contact Information</h3>
+            <p class="contact-intro">
+              Feel free to reach out via email or connect on GitHub and LinkedIn. (Update the
+              placeholder links below with your personal handles.)
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:yadukrishnan.bca@example.com">yadukrishnan.bca@example.com</a>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/your-linkedin-username
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer">
+                  github.com/your-github-username
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span>Bengaluru, Karnataka, India (Jain University)</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form with Client-Side Validation -->
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <p class="form-note">
+              Note: This static portfolio validates your message in the browser (no backend server
+              is connected). Valid messages can also be opened directly in your email app.
+            </p>
+
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your full name" required />
+              <span class="error-text" id="error-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+              <span class="error-text" id="error-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Collaboration, project idea, or greeting" required />
+              <span class="error-text" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <span class="error-text" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-form-actions">
+              <button type="submit" class="btn btn-primary">Validate &amp; Preview Message</button>
+            </div>
+
+            <div class="form-status" id="contact-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <strong>Yadukrishnan S</strong>
+        <span>BCA 1st-Year Student &bull; Jain University</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">
+        Built with HTML5, CSS3 &amp; Vanilla JavaScript &bull; Beginner Portfolio Template
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    &uarr;
+  </button>
+
+  <!-- =========================================================
+       SHARED PREVIEW MODAL (Certificates, Proofs, Demos, Resume)
+       ========================================================= -->
+  <div class="modal-backdrop hidden" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">
+        &times;
+      </button>
+      <span class="section-tag" id="modal-type">Preview</span>
+      <h3 id="modal-title">Preview Title</h3>
+      <p class="modal-meta" id="modal-meta"></p>
+      <div class="modal-preview-box" id="modal-preview-box">
+        <p id="modal-desc"></p>
+      </div>
+      <div class="modal-footer-actions" id="modal-footer-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="modal-ok-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
